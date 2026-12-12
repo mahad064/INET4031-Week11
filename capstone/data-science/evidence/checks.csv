@@ -6,9 +6,7 @@ file exists capstone/data-science/control-matrix.csv,PASS,present,capstone/data-
 file exists capstone/data-science/risk-register.md,PASS,present,capstone/data-science/risk-register.md
 file exists capstone/data-science/risk-register.csv,PASS,present,capstone/data-science/risk-register.csv
 file exists capstone/data-science/scripts/generate_data.py,PASS,present,capstone/data-science/scripts/generate_data.py
-file exists capstone/data-science/scripts/collect_evidence.py,PASS,present,capstone/data-science/scripts/collect_evidence.py
-file exists capstone/data-science/scripts/environment_checkpoint.sh,PASS,present,capstone/data-science/scripts/environment_checkpoint.sh
-file exists capstone/data-science/data/generated_incidents.csv,PASS,present,capstone/data-science/data/generated_incidents.csv
+file exists capstone/data-science/scripts/collect,capstone/data-science/data/generated_incidents.csv
 file exists capstone/data-science/output/data_quality.csv,PASS,present,capstone/data-science/output/data_quality.csv
 file exists capstone/data-science/TOOL-VERSIONS.txt,PASS,present,capstone/data-science/TOOL-VERSIONS.txt
 file exists capstone/data-science/requirements.txt,PASS,present,capstone/data-science/requirements.txt
